@@ -17,6 +17,18 @@ function getComputerChoice(){
     }
 }
 
-console.log(getComputerChoice())
+let computerChoice = getComputerChoice()
+
+console.log(computerChoice)
 
 //Computer Choice Complete
+
+function getHumanChoice(){
+    return prompt(`Pick your poison: Rock, Paper, or Siccors
+Which will it be?`
+    )
+}       
+
+let humanChoice = getHumanChoice()
+
+console.log(humanChoice)
